@@ -1,0 +1,128 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    /* Fallback color if the image fails to l oad */
+    background-color: #a1c4fd; 
+    /* https://www.weareteachers.com/wp-content/uploads/Game_BrainDash60_Theme_Multiplication.png */
+    background-image: url('https://www.weareteachers.com/wp-content/uploads/Game_BrainDash60_Theme_Multiplication.png'); 
+    /* Ensures the image stretches to cover the whole screen */
+    background-size: cover; 
+    /* Centers the background image perfectly */
+    background-position: center; 
+    /* Keeps the background fixed while operating the game */
+    background-repeat: no-repeat; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.game-container {
+    /* Uses semi-transparent white so the background image subtly shows through */
+    background: rgba(255, 255, 255, 0.92); 
+    /* Adds a modern blur effect behind the game box */
+    backdrop-filter: blur(5px); 
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 450px;
+}
+
+h1 {
+    color: #4a69bd;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.score-board {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    background: rgba(241, 242, 246, 0.8);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#score {
+    color: #2ed573;
+}
+
+.question-box {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #2f3542;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.8rem;
+    text-align: center;
+    border: 3px solid #dfe4ea;
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.3s;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+input[type="number"]:focus {
+    border-color: #1e90ff;
+}
+
+/* Removes standard up/down arrows from number input */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(30, 144, 255, 0.2);
+}
+
+button:hover {
+    background-color: #3742fa;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.feedback {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    height: 30px;
+}
+
+.correct {
+    color: #2ed573;
+    text-shadow: 1px 1px 1px rgba(255,255,255,0.8);
+}
+
+.incorrect {
+    color: #ff4757;
+    text-shadow: 1px 1px 1px rgba(255,255,255,0.8);
+}
